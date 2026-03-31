@@ -1,0 +1,45 @@
+D:/modelsimlabs/lab6Pavlenko_IO_46/secondtest_sum.v {1 {vlog -work work D:/modelsimlabs/lab6Pavlenko_IO_46/secondtest_sum.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module test_sum_8bit
+
+Top level modules:
+	test_sum_8bit
+
+} {} {}} D:/modelsimlabs/lab6Pavlenko_IO_46/ref_sum_Pavlenko_IO_46.v {1 {vlog -work work D:/modelsimlabs/lab6Pavlenko_IO_46/ref_sum_Pavlenko_IO_46.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module ref_sum
+
+Top level modules:
+	ref_sum
+
+} {} {}} D:/modelsimlabs/lab6Pavlenko_IO_46/secondref_sum.v {1 {vlog -work work D:/modelsimlabs/lab6Pavlenko_IO_46/secondref_sum.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module ref_sum_8bit
+
+Top level modules:
+	ref_sum_8bit
+
+} {} {}} D:/modelsimlabs/lab6Pavlenko_IO_46/my_sum_Pavlenko_IO_46.v {1 {vlog -work work D:/modelsimlabs/lab6Pavlenko_IO_46/my_sum_Pavlenko_IO_46.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module my_sum
+-- Compiling module bitsum
+
+Top level modules:
+	my_sum
+
+} {} {}} D:/modelsimlabs/lab6Pavlenko_IO_46/my_secondsum_Pavlenko_Artur_IO_46.v {1 {vlog -work work D:/modelsimlabs/lab6Pavlenko_IO_46/my_secondsum_Pavlenko_Artur_IO_46.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module my_sum_8bit
+-- Compiling module bitsum_8bit
+
+Top level modules:
+	my_sum_8bit
+
+} {} {}} D:/modelsimlabs/lab6Pavlenko_IO_46/test_sum_Pavlenko_IO_46.v {1 {vlog -work work D:/modelsimlabs/lab6Pavlenko_IO_46/test_sum_Pavlenko_IO_46.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module test_sum
+
+Top level modules:
+	test_sum
+
+} {} {}}

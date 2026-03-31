@@ -1,0 +1,233 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\modelsimlabs\lab5Pavlenko_IO_46
+vbitsum
+Z1 !s100 9C_?SzM9RX2eBC;k5SHog2
+Z2 IYfCTQEI;K]PE6dGQ>Rced1
+Z3 Vi9NGmz9LhHK1Bn8hXVK7o2
+Z4 dD:\modelsimlabs\lab6Pavlenko_IO_46
+Z5 w1773504445
+Z6 8D:/modelsimlabs/lab6Pavlenko_IO_46/my_sum_Pavlenko_IO_46.v
+Z7 FD:/modelsimlabs/lab6Pavlenko_IO_46/my_sum_Pavlenko_IO_46.v
+L0 15
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s108 1773506518.708000
+Z10 !s107 D:/modelsimlabs/lab6Pavlenko_IO_46/my_sum_Pavlenko_IO_46.v|
+Z11 !s90 -reportprogress|300|-work|work|D:/modelsimlabs/lab6Pavlenko_IO_46/my_sum_Pavlenko_IO_46.v|
+Z12 o-work work -O0
+!i10b 1
+!s85 0
+!s101 -O0
+vbitsum_8bit
+Z13 !s100 NTDJEYnV9Ef6HId?h^hhn2
+Z14 I<FLEPna5d4Q4QA9f=VeTR0
+Z15 VH6e3H9l:>:fH1C6DED0XL1
+R4
+Z16 w1773506519
+Z17 8D:/modelsimlabs/lab6Pavlenko_IO_46/my_secondsum_Pavlenko_Artur_IO_46.v
+Z18 FD:/modelsimlabs/lab6Pavlenko_IO_46/my_secondsum_Pavlenko_Artur_IO_46.v
+L0 20
+R8
+r1
+31
+Z19 !s108 1773506519.656000
+Z20 !s107 D:/modelsimlabs/lab6Pavlenko_IO_46/my_secondsum_Pavlenko_Artur_IO_46.v|
+Z21 !s90 -reportprogress|300|-work|work|D:/modelsimlabs/lab6Pavlenko_IO_46/my_secondsum_Pavlenko_Artur_IO_46.v|
+R12
+!i10b 1
+!s85 0
+!s101 -O0
+vmy_secondsum
+Z22 IOBKKcJOz`1oS]57VNCF?J1
+Z23 VYP@A?ZmN_`g7T;45VYEkV1
+R4
+Z24 w1773505332
+R17
+R18
+L0 13
+R8
+r1
+31
+Z25 !s108 1773505343.090000
+R20
+R21
+R12
+Z26 !s100 Ea]b`h3hKgc:27[L^[>Wn1
+!i10b 1
+!s85 0
+!s101 -O0
+vmy_sum
+Z27 !s100 jj2_oVSdDoa`eC<HX5c1L3
+Z28 Ia;<GiCS6bgR25d>@6BP`m2
+Z29 V>AYa<]z<eWj:6=M96`WNj3
+R4
+R5
+R6
+R7
+L0 1
+R8
+r1
+31
+R9
+R10
+R11
+R12
+!i10b 1
+!s85 0
+!s101 -O0
+vmy_sum_8bit
+Z30 !s100 CDl=6:mQIO;oOQ?`2COM41
+Z31 IFUbL9HLbWe>;<7;W[BXb21
+Z32 VSj@^ZhNbYEUGLb`li;XTk1
+R4
+R16
+R17
+R18
+L0 1
+R8
+r1
+31
+R19
+R20
+R21
+R12
+!i10b 1
+!s85 0
+!s101 -O0
+vref_sum
+Z33 !s100 1ZR5cmaTJeY7D[9TeE0RI2
+Z34 I6`WnNRQNO?S8>;TaJm<_H0
+Z35 V2OO;EahzC8PXB3K:FbSOT0
+R4
+Z36 w1773504446
+Z37 8D:/modelsimlabs/lab6Pavlenko_IO_46/ref_sum_Pavlenko_IO_46.v
+Z38 FD:/modelsimlabs/lab6Pavlenko_IO_46/ref_sum_Pavlenko_IO_46.v
+L0 1
+R8
+r1
+31
+Z39 !s90 -reportprogress|300|-work|work|D:/modelsimlabs/lab6Pavlenko_IO_46/ref_sum_Pavlenko_IO_46.v|
+R12
+Z40 !s108 1773506518.771000
+Z41 !s107 D:/modelsimlabs/lab6Pavlenko_IO_46/ref_sum_Pavlenko_IO_46.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vref_sum_8bit
+Z42 !s100 hTXS]^fOYdHBz@o]e3QoA2
+Z43 Icl]:8V5ia_]CKo<ScZ5cd3
+Z44 V_ZOKS25go35DLQGhIbic=2
+R4
+Z45 w1773506520
+Z46 8D:/modelsimlabs/lab6Pavlenko_IO_46/secondref_sum.v
+Z47 FD:/modelsimlabs/lab6Pavlenko_IO_46/secondref_sum.v
+L0 1
+R8
+r1
+31
+Z48 !s90 -reportprogress|300|-work|work|D:/modelsimlabs/lab6Pavlenko_IO_46/secondref_sum.v|
+R12
+!i10b 1
+!s85 0
+Z49 !s108 1773506520.264000
+Z50 !s107 D:/modelsimlabs/lab6Pavlenko_IO_46/secondref_sum.v|
+!s101 -O0
+vsecondbitsum
+Z51 IF0FMXb5l^HI=NdlRY6FL`1
+Z52 VIZimN8aOXzbVP7Q<k:k2]2
+R4
+R24
+R17
+R18
+L0 1
+R8
+r1
+31
+R25
+R20
+R21
+R12
+Z53 !s100 JhZQh0;5jFT[Q1``_dS5_1
+!i10b 1
+!s85 0
+!s101 -O0
+vsecondref_sum
+Z54 IGAX9afR^<7Jacl@Z1;<W62
+Z55 VEjm=7>mc9;HiRBEhiDIO]0
+R4
+Z56 w1773505321
+R46
+R47
+L0 1
+R8
+r1
+31
+R12
+Z57 !s100 AnS7E_@WfHO]iam4G2;=m3
+Z58 !s108 1773505343.140000
+R50
+R48
+!i10b 1
+!s85 0
+!s101 -O0
+vsecondtest_sum
+Z59 IB`<<J`[AgCGHXGogMc`341
+Z60 Vc9O>oG0iC5di9UA7AICBA1
+R4
+Z61 w1773505323
+Z62 8D:/modelsimlabs/lab6Pavlenko_IO_46/secondtest_sum.v
+Z63 FD:/modelsimlabs/lab6Pavlenko_IO_46/secondtest_sum.v
+L0 1
+R8
+r1
+31
+R12
+Z64 !s100 :mDTIfebUMfT0]c<`^C_h2
+Z65 !s108 1773505343.170000
+Z66 !s107 D:/modelsimlabs/lab6Pavlenko_IO_46/secondtest_sum.v|
+Z67 !s90 -reportprogress|300|-work|work|D:/modelsimlabs/lab6Pavlenko_IO_46/secondtest_sum.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtest_sum
+Z68 !s100 KAA=Q=3azNPlT<FEQJYl61
+Z69 Id;fi9d4Xe2bJR6Hlg@b^m3
+Z70 V?[S@XOc7;P58OizZje^Po0
+R4
+R36
+Z71 8D:/modelsimlabs/lab6Pavlenko_IO_46/test_sum_Pavlenko_IO_46.v
+Z72 FD:/modelsimlabs/lab6Pavlenko_IO_46/test_sum_Pavlenko_IO_46.v
+L0 1
+R8
+r1
+31
+Z73 !s90 -reportprogress|300|-work|work|D:/modelsimlabs/lab6Pavlenko_IO_46/test_sum_Pavlenko_IO_46.v|
+R12
+Z74 !s108 1773506518.806000
+Z75 !s107 D:/modelsimlabs/lab6Pavlenko_IO_46/test_sum_Pavlenko_IO_46.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtest_sum_8bit
+!i10b 1
+!s100 Uf0JAGnm8hbE90OK2o?]K2
+IaziSC[F`T>17zO^]1_LiU2
+Z76 VAm01_<ZF8Z^ZLbNEzF7bN0
+R4
+w1773506513
+R62
+R63
+L0 1
+R8
+r1
+!s85 0
+31
+!s108 1773506520.324000
+!s107 D:/modelsimlabs/lab6Pavlenko_IO_46/secondtest_sum.v|
+R67
+!s101 -O0
+R12
